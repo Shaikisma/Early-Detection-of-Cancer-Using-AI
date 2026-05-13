@@ -76,8 +76,7 @@ python Main.py
 ---
 
 ## 📷 Screenshots
-(Add your project screenshots here)
-
+Link: https://drive.google.com/file/d/1hl-FfjZXCjB53IrPGRMt5IYZvK0aQBvS/view?usp=sharing
 ---
 
 ## 👨‍💻 Developed By
